@@ -1,0 +1,21 @@
+# Local Python/Conda runtime
+TCN0/
+
+# Classmate's independent LSTM project is not part of this repository
+push_box_lstm/
+
+# Regenerable datasets and MATLAB binary artifacts
+data/processed/
+*.mat
+*.fig
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local reference image unrelated to the reproducible experiment
+1.jpg
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
